@@ -1,0 +1,2 @@
+psutil
+mac-vendor-lookup
